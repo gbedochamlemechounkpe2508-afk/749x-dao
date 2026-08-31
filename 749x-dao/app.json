@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "749X.Dao",
+    "slug": "749x-dao",
+    "scheme": "749xdao",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.x749.dao"
+    },
+    "android": {
+      "package": "com.x749.dao",
+      "adaptiveIcon": {
+        "backgroundColor": "#232323",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
